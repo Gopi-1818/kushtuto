@@ -1,5 +1,5 @@
 # commonclassroom is OP
 
-Sandesh more says that community is amazing.
-Sandesh made this change.
+Gopi says that community is amazing.
+Gopi made this change.
 
